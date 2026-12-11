@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Yakshith Poojary 👋
 
-<!--
-**Yakshithpoojary/yakshithpoojary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | AI & Python Enthusiast
 
-Here are some ideas to get you started:
+I'm an Electronics and Communication Engineering student passionate about building software, exploring Artificial Intelligence, and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 ECE Undergraduate
+- 💻 Learning Python and Software Development
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🌱 Exploring Git, GitHub and Open Source
+- 🎯 Working towards becoming a skilled Software Engineer
+
+### 🛠️ Technologies I'm Learning
+- Python
+- Git & GitHub
+- Artificial Intelligence
+- Machine Learning
+
+### 📌 Current Focus
+Building practical projects, strengthening programming fundamentals, and developing real-world software engineering skills.
+
+### 📫 Connect With Me
+- GitHub: [@yakshithpoojary](https://github.com/yakshithpoojary)
